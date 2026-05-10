@@ -1,0 +1,15 @@
+1.1 b>cd if c = -c
+= b >-c*d
+-yes because c is now negative making the expresion even lower
+
+1.2 d>e and - d< -e
+= let d =3 and e =2
+= 3 >2 and -3 < -2
+
+1.3 (8)^2 = 8 * 8 =64
+
+1.4 square root (y) = 5
+= 5^2= 5*5 =25
+= y =25
+
+1.5 a -(-b)= a * b
